@@ -1,0 +1,53 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# Cache and temporary files
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter runtime files
+.ipynb_checkpoints/
+share/
+etc/
+
+# Local datasets - remove this rule if you intentionally want to publish them
+data/
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE and cache
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+*.log
